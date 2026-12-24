@@ -10,13 +10,13 @@
 
 ## About Pub Quiz TV
 
-Pub Quiz TV turns your television into the pub on quiz night. It has all 52,698 questions from the Pub Quiz app, with picture rounds, music rounds you name by ear, a Joker for double points and a chalkboard after every round.
+Pub Quiz TV turns your television into the pub on quiz night. It has all 52,669 questions from the Pub Quiz app, with picture rounds, music rounds you name by ear, a Joker for double points and a chalkboard after every round.
 
 Up to eight players or teams answer on their own phones: scan the code on the TV and you're in. There's no app to install, and iPhones work too. Let the TV run the whole night, or hand one phone the microphone and have a real quizmaster. You can play on your own too, with just the TV remote.
 
 ### The questions
 
-- **52,698 questions:** General knowledge, British culture, history, geography, science and nature, sport, film and TV, music, food and drink, arts and literature, and words. The same bank as Pub Quiz on the phone.
+- **52,669 questions:** General knowledge, British culture, history, geography, science and nature, sport, film and TV, music, food and drink, arts and literature, and words. The same bank as Pub Quiz on the phone.
 - **Picture rounds, TV size:** Flags, country outlines, famous landmarks and emoji puzzles across the big screen.
 - **Music rounds:** Name the tune: out-of-copyright melodies played through the TV's speakers. Press to hear it again.
 - **Choices or typed:** Multiple choice, true or false, closest number, or typed answers that are marked kindly for small spelling slips.
