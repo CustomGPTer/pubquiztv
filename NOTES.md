@@ -1,8 +1,6 @@
-Pub Quiz TV 1.0.2: steadier phones, and games that wait for you.
+Pub Quiz TV 1.0.3: phones stay awake during a game.
 
-- **Lost phones are noticed quickly.** If a phone drops off the Wi-Fi, the TV and the phone both know within about eight seconds, and it keeps trying until it's back in its seat.
-- **Nothing is lost behind the TV's own boxes.** If voice search or the power menu comes up over a game, the question and its timer wait until you carry on.
-- **The TV's own screensaver can start** after five minutes with no game going and nobody pressing anything.
+- **Phones stay awake.** A phone's screen used to turn off in the middle of a game if you didn't touch it. It now stays on while you're in the game, and goes to sleep as usual once the TV is off.
 
 Everything saved on the TV stays when you update.
 
