@@ -1,6 +1,9 @@
-Pub Quiz TV 1.0.3: phones stay awake during a game.
+Pub Quiz TV 1.0.4: put right for people joining on an older phone.
 
-- **Phones stay awake.** A phone's screen used to turn off in the middle of a game if you didn't touch it. It now stays on while you're in the game, and goes to sleep as usual once the TV is off.
+- On phones with an older browser, your own picture, the microphone and the category wheel are full size again.
+- The answer buttons have their colours back on those phones.
+
+It affected iPhones that stop at iOS 15, such as the 6s and 7, and Android browsers from before late 2022. Nothing changes on newer phones or on the TV.
 
 Everything saved on the TV stays when you update.
 
